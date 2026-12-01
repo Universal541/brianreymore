@@ -1,5 +1,8 @@
 ---
-title: "The Computer Says No: The Industrialization of Human Helplessness"
+series: "The Administrative Colonization of Human Life"
+seriesPart: 1
+title: "The Computer Says No"
+subtitle: "The Industrialization of Human Helplessness"
 description: "The unpaid employee economy, the industrialization of helplessness, and the peculiar disappearance of human beings from systems designed to serve them."
 pubDate: "2026-09-08"
 featured: false
