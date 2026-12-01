@@ -1,5 +1,5 @@
 ---
-title: "Technology Was Supposed to Make Our Lives Easier. What the Fuck Happened?"
+title: "The Computer Says No: The Industrialization of Human Helplessness"
 description: "The unpaid employee economy, the industrialization of helplessness, and the peculiar disappearance of human beings from systems designed to serve them."
 pubDate: "2026-09-08"
 featured: false
